@@ -1,7 +1,7 @@
 import tkinter as tk
 import threading
 
-from PIL import Image, ImageDraw
+from PIL import Image
 import pystray
 
 from Modules.schedule_manager import change_time, start_schedule, stop_schedule
