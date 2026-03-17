@@ -1,7 +1,15 @@
-from GUI.window import create_window
-from Modules.bin_clear import clear_bin
+import tkinter as tk
 
-create_window()
+from GUI.window import create_window
+
+
+def main():
+    root = tk.Tk()
+    root.title("Auto recycle bin cleaner")
+    root.geometry("320x480")
+
+    create_window(root)
+
 
 if __name__ == "__main__":
-    clear_bin()
+    main()

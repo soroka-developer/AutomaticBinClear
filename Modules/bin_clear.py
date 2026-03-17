@@ -1,4 +1,5 @@
 import ctypes
+from tkinter import messagebox
 
 
 def clear_bin():
@@ -9,7 +10,5 @@ def clear_bin():
         result = SHEmptyRecycleBin(None, None, flags)
         if result == 0:
             print("Recycle bin cleared!")
-        else:
-            print(f"System return code: {result}")
     except Exception as e:
-        print("Error on system function calling:", e)
+        messagebox.showerror("Error", f"Error: {e}")
